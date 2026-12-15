@@ -204,4 +204,3 @@ colombia-air-traffic-analysis/
 
 - **Contexto académico:** Proyecto Final — EstudIA Nivel Básico, Alcaldía de Medellín · Nodo EAFIT · Corporación Gilberto Echeverri Mejía.
 - **Fuente de datos:** dataset público de transporte aéreo comercial origen–destino de Colombia.
-- **Portada:** generada programáticamente con `scripts/generate_banner.py` (Python + Pillow).
