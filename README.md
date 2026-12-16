@@ -8,7 +8,7 @@
   <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black">
   <img alt="Power Query" src="https://img.shields.io/badge/Limpieza-Power%20Query-168B83">
   <img alt="DAX" src="https://img.shields.io/badge/An%C3%A1lisis-DAX-335C81">
-  <img alt="Estado" src="https://img.shields.io/badge/Estado-En%20desarrollo-F59E0B">
+  <img alt="Estado" src="https://img.shields.io/badge/Estado-Dashboard%20completado-168B83">
 </p>
 
 Proyecto final del programa **EstudIA — Nivel Básico**. Análisis del tráfico aéreo comercial origen–destino de Colombia mediante **Power BI Desktop**.
@@ -61,7 +61,7 @@ Durante la revisión inicial se identificaron 52 valores faltantes de pasajeros 
 | Participación por aerolínea | Proporción de pasajeros por empresa |
 | Evolución temporal | Pasajeros por año y mes |
 
-Las medidas concretas y el modelo relacional definitivo se definirán dentro de Power BI.
+Las medidas y el modelo relacional ya se implementaron dentro de Power BI. Véanse los [resultados y conclusiones](docs/04_resultados_y_conclusiones.md).
 
 ## Estructura del repositorio
 
@@ -70,7 +70,7 @@ colombia-air-traffic-analysis/
 ├── assets/          # Portada
 ├── data/            # CSV original
 ├── dashboard/       # Archivo .pbix final (pendiente)
-├── docs/            # Guía del taller
+├── docs/            # Guía, metodología, resultados y conclusiones
 ├── presentation/    # Presentación final (pendiente)
 ├── README.md
 └── .gitignore
@@ -91,9 +91,10 @@ colombia-air-traffic-analysis/
 
 - [x] Definición del problema y preguntas de negocio.
 - [x] Repositorio y dataset inicial.
-- [ ] Limpieza y transformaciones en Power Query.
-- [ ] Modelo relacional en Power BI.
-- [ ] Medidas DAX y dashboard.
+- [x] Limpieza y transformaciones en Power Query.
+- [x] Modelo relacional en Power BI.
+- [x] Medidas DAX y dashboard.
+- [x] Documentación de hallazgos y conclusiones.
 - [ ] Presentación final.
 
 ## Limitaciones
@@ -108,7 +109,7 @@ colombia-air-traffic-analysis/
 - [Alcance y objetivos](docs/01_alcance_y_objetivos.md): problema, preguntas, límites y entregables.
 - [Fuente y diccionario de datos](docs/02_fuente_y_diccionario.md): 16 columnas, tipos esperados y precauciones.
 - [Metodología de Power BI](docs/03_metodologia_power_bi.md): proceso y criterios de cierre.
-- **Resultados y hallazgos:** se documentarán al terminar el dashboard con cifras verificadas.
+- [Resultados, hallazgos y conclusiones](docs/04_resultados_y_conclusiones.md): resultados observados, interpretaciones y límites del análisis.
 - Guía: [Proyecto Final — EstudIA Nivel Básico](docs/Proyecto_Final_Nivel_Basico_EstudIA.docx).
 - Contexto académico: EstudIA — Alcaldía de Medellín, Nodo EAFIT y Corporación Gilberto Echeverri Mejía.
 - Datos: conjunto público de transporte aéreo comercial origen–destino de Colombia.
