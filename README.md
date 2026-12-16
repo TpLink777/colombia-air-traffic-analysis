@@ -105,6 +105,10 @@ colombia-air-traffic-analysis/
 
 ## Documentación y créditos
 
+- [Alcance y objetivos](docs/01_alcance_y_objetivos.md): problema, preguntas, límites y entregables.
+- [Fuente y diccionario de datos](docs/02_fuente_y_diccionario.md): 16 columnas, tipos esperados y precauciones.
+- [Metodología de Power BI](docs/03_metodologia_power_bi.md): proceso y criterios de cierre.
+- **Resultados y hallazgos:** se documentarán al terminar el dashboard con cifras verificadas.
 - Guía: [Proyecto Final — EstudIA Nivel Básico](docs/Proyecto_Final_Nivel_Basico_EstudIA.docx).
 - Contexto académico: EstudIA — Alcaldía de Medellín, Nodo EAFIT y Corporación Gilberto Echeverri Mejía.
 - Datos: conjunto público de transporte aéreo comercial origen–destino de Colombia.
