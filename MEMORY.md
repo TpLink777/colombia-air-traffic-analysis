@@ -45,13 +45,26 @@ Indicadores iniciales: total pasajeros, total carga en kg, pasajeros por ruta, p
 
 Estos datos proceden de la exploración inicial. **No se ha acordado todavía** una política definitiva de eliminación de duplicados o imputación de pasajeros. Mantener el CSV sin modificar. Diferenciar `null` y cero.
 
-## 4. Estado verificable
+## 4. Documentación base creada
+
+Los siguientes archivos **ya fueron creados y guardados en GitHub**:
+
+| Archivo | Contenido | Estado |
+| --- | --- | --- |
+| `docs/01_alcance_y_objetivos.md` | Problema, objetivos, preguntas Q01–Q05, límites y entregables | Creado; alcance definido |
+| `docs/02_fuente_y_diccionario.md` | Fuente, 16 columnas originales, tipos **propuestos** y precauciones de calidad | Creado; verificar tipos definitivos al trabajar en Power Query |
+| `docs/03_metodologia_power_bi.md` | Pasos y criterios de aceptación de Power Query, modelo relacional, DAX, dashboard y presentación | Creado como **plan**, ejecución pendiente |
+| `docs/Proyecto_Final_Nivel_Basico_EstudIA.docx` | Guía académica original | Conservada |
+
+El `README.md` enlaza los tres documentos nuevos. **La documentación de resultados, hallazgos, conclusiones y transformaciones realmente ejecutadas se realizará al terminar el dashboard**, con cifras y capturas comprobadas. No confundir documentos metodológicos terminados con implementación Power BI completada.
+
+## 5. Estado verificable
 
 | Área | Estado al 15/12/2026 | Próximo resultado |
 | --- | --- | --- |
 | Alcance y preguntas | Definidos | Mantener consistencia con la rúbrica |
 | Jira CAT | Reorganizado alrededor de Power BI | Ejecutar y cerrar tickets con evidencia |
-| Repositorio GitHub | README y archivos de guía adaptados; fuente y guía conservadas | Guardar los entregables finales |
+| Repositorio GitHub | README y archivos de guía adaptados; fuente y guía conservadas | Guardar los entregables finales |\n| Documentación base | **Completada**: alcance, diccionario inicial y metodología en `docs/`; enlazados desde README | Actualizar solo con cambios reales; reservar resultados para el cierre |
 | Exploración previa | CSV revisado en Colab; solo como referencia | No repetir un EDA exhaustivo |
 | Power Query | **Pendiente** | Importar y aplicar transformaciones necesarias |
 | Modelo relacional Power BI | **Pendiente** | Construir relaciones y comprobar totales |
@@ -61,7 +74,7 @@ Estos datos proceden de la exploración inicial. **No se ha acordado todavía** 
 
 Los archivos `dashboard/` y `presentation/` pueden no existir aún en GitHub porque las carpetas vacías no se versionan.
 
-## 5. Próxima acción concreta
+## 6. Próxima acción concreta
 
 **Iniciar en Power BI Desktop**:
 
@@ -72,12 +85,12 @@ Los archivos `dashboard/` y `presentation/` pueden no existir aún en GitHub por
 
 Trabajar de manera incremental y verificar cada avance antes de pasar al siguiente paso.
 
-## 6. Reglas y límites prácticos
+## 7. Reglas y límites prácticos
 
 - No reintroducir Pandas, PostgreSQL ni SQL externo sin razón académica o técnica justificada.
 - No convertir el taller en una investigación extensa de calidad de datos.
 - No eliminar duplicaciones, asumir códigos o rellenar nulos sin criterio.
 - No presentar el modelo anterior de PostgreSQL como si ya estuviera implementado en Power BI.
-- Documentar únicamente decisiones de limpieza, relaciones, medidas, resultados y limitaciones que ayuden a reproducir o defender el taller.
+- La documentación base ya existe; no crear archivos duplicados para repetir el alcance, el diccionario o la metodología.\n- Documentar decisiones de limpieza, relaciones y medidas una vez realizadas. Los resultados, hallazgos y conclusiones se documentan al final, con evidencia del dashboard.
 - No comparar directamente 2026 parcial con años completos ni confundir rutas inversas.
 - Corregir este archivo cuando cambie el estado real; registrar fechas y evitar afirmaciones no verificadas.
