@@ -10,6 +10,21 @@ El objetivo es entregar una solución **sencilla, funcional y defendible** de an
 
 Antes de cualquier tarea, consultar `README.md` y, si se discuten requisitos académicos, `docs/Proyecto_Final_Nivel_Basico_EstudIA.docx`. El plan explicado recientemente en clase prioriza Power BI. **No asegurar que se eliminó un requisito escrito de SQL sin confirmación del docente.**
 
+## 1.1. Documentación de referencia y prioridades
+
+Consultar el archivo correcto para cada necesidad; **evitar duplicar su contenido en otros documentos**:
+
+| Archivo | Uso |
+| --- | --- |
+| `README.md` | Visión general, instrucciones para abrir el proyecto y estado público. |
+| `docs/01_alcance_y_objetivos.md` | Problema, objetivos, cinco preguntas de negocio, alcance y criterios de entrega. |
+| `docs/02_fuente_y_diccionario.md` | Descripción y 16 columnas originales, tipos previstos y precauciones de calidad. Los tipos definitivos siguen pendientes de Power Query. |
+| `docs/03_metodologia_power_bi.md` | Procedimiento de importación, transformación, modelo, DAX, dashboard, pruebas y sustentación. Es un **plan**, no evidencia de ejecución. |
+| `docs/Proyecto_Final_Nivel_Basico_EstudIA.docx` | Guía académica original; confirmar con el docente posibles diferencias con la indicación de hacer el trabajo en Power BI. |
+| `MEMORY.md` | Avances verificables, decisiones recientes, próximos pasos y cuestiones abiertas. |
+
+**Orden para tomar decisiones:** requisito académico confirmado → alcance acordado → evidencia en archivos/PBIX → documentación del proceso. Si hay contradicciones, explicarlas antes de modificarlas.
+
 ## 2. Cómo colaborar
 
 - Responder en **español**, con explicaciones claras y cortas.
@@ -52,6 +67,14 @@ Responder las cinco preguntas acordadas:
 - Diseñar un dashboard legible, con tarjetas, gráficos pertinentes y al menos **dos filtros interactivos** como objetivo de trabajo.
 - Comparar períodos equivalentes: **2026 es parcial** según la fuente documentada.
 - No afirmar causalidad, rentabilidad ni puntualidad a partir de datos de volumen.
+
+### Documentación durante el desarrollo
+
+- Los tres documentos de base de `docs/` **ya están creados**. Actualizarlos cuando cambie el alcance, el diccionario efectivo o el procedimiento, en lugar de generar documentos redundantes.
+- En `docs/02_fuente_y_diccionario.md`, distinguir tipos **propuestos** de tipos **aplicados** y resultados exploratorios preliminares de resultados finales.
+- En `docs/03_metodologia_power_bi.md`, marcar tareas como completadas solo con evidencia en Power BI.
+- **Reservar la documentación de resultados, hallazgos y conclusiones para el cierre del dashboard**. Nunca escribir resultados hipotéticos como hechos ni adelantar cifras que aún no hayan sido validadas.
+- Mantener enlaces relativos correctos y sincronizar los cambios de alcance con `README.md`, `AGENTS.md` y `MEMORY.md` cuando corresponda.
 
 ### Presentación y entrega
 
